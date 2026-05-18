@@ -1,11 +1,10 @@
 # Single vs Multi Agent Flow
 
 ## Single Agent
-- Response 생성 → 검색된 청크 받아서 메시지 만드는 일, 별도 LLM call 불필요
-- Single Agent 채택
+- Response 생성 → 검색된 청크를 받아서 메시지 만드는 일이므로 단일 에이전트로 가능하다.
 
 ## Multi Agent
-- RAGAS 점수가 낮을 때 고려 
+- RAGAS 점수가 낮을 때 고려한다.
 
 <img width="640" height="458" alt="image" src="https://github.com/user-attachments/assets/0e8c6b25-8dd8-4f02-b2d4-c5a5725c8e79" />
 
