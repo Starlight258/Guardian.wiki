@@ -19,6 +19,7 @@ Query Rewrite를 통해 질문에서 핵심 키워드를 뽑아 벡터 DB에 질
 ## 구현 1
 <img width="540" height="480" alt="image" src="https://github.com/user-attachments/assets/0f54da9a-6e8c-4175-aeb7-dd8f9e61a796" />
 
+- [커밋](48ad96c94bee7bcb468f21559cb196b9c7d13409)
 - 완전한 문제 해결은 아님
 - 짧은 쿼리여도 부정확한 문서가 매칭될 수 있는 문제가 여전함
 
