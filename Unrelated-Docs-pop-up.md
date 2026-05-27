@@ -24,4 +24,8 @@ Query Rewrite를 통해 질문에서 핵심 키워드를 뽑아 벡터 DB에 질
 - 짧은 쿼리여도 부정확한 문서가 매칭될 수 있는 문제가 여전함
 
 ## 구현 2
-- top-k?
+- min similarity threshold 추가
+- 짧은 쿼리도 rewrite
+- vector + keyword hybrid
+- top-k 축소 + reranker -> 좋은듯? (우선 구현 1로 하다가 문제 생기면 고민)
+- 쿼리 의도 분류
