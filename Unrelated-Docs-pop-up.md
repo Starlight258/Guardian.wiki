@@ -15,3 +15,12 @@ Query Rewrite를 통해 질문에서 핵심 키워드를 뽑아 벡터 DB에 질
 ## 고민할 점
 - LLM 호출이 한번 더 늘어나기 때문에 지연 시간이 길어진다. -> 앞에 deterministic하게 전처리하는 과정을 거치고, 긴 쿼리의 경우에만 query rewrite를 한다.
 - 노이즈를 줄이지 완전한 해결 방법은 아닌것 같다. 계속 평가해야할듯. 
+
+## 구현 1
+<img width="1240" height="880" alt="image" src="https://github.com/user-attachments/assets/0f54da9a-6e8c-4175-aeb7-dd8f9e61a796" />
+
+- 완전한 문제 해결은 아님
+- 짧은 쿼리여도 부정확한 문서가 매칭될 수 있는 문제가 여전함
+
+## 구현 2
+- top-k?
